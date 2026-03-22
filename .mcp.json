@@ -1,0 +1,6 @@
+{
+  "servers": {
+    "mcp-tool": {      "url": "http://localhost:9000/mcp"
+    }
+  }
+}
